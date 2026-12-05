@@ -1,6 +1,6 @@
 {
   "app": "CLOUD & CAPITAL - Market Tape",
-  "generated_at_utc": "2026-12-04T21:30:20+00:00",
+  "generated_at_utc": "2026-12-05T03:08:59+00:00",
   "benchmark": "SPY",
   "group_count": 7,
   "instrument_count": 48,
@@ -70,7 +70,7 @@
     "tickers_total": 339,
     "tickers_used": 332,
     "filtered_out_count": 7,
-    "generated_at_utc": "2026-12-04T21:30:20+00:00",
+    "generated_at_utc": "2026-12-05T03:08:59+00:00",
     "data_quality": [
       {
         "ticker": "QRVO",
@@ -118,7 +118,7 @@
         "price_date": "2026-12-04",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": 0.23,
+        "intra_pct": 0.24,
         "rs1m": 2.081,
         "trend_grade": "A",
         "tradingview_symbol": "NYSE:MSI"
@@ -601,7 +601,7 @@
         "price_date": "2026-12-04",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": 1.72,
+        "intra_pct": 1.7,
         "rs1m": -1.133,
         "trend_grade": "C",
         "tradingview_symbol": "NYSE:CI"
@@ -775,7 +775,7 @@
         "price_date": "2026-12-04",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": 0.23,
+        "intra_pct": 0.24,
         "rs1m": 2.081,
         "trend_grade": "A",
         "tradingview_symbol": "NYSE:MSI"
@@ -1258,7 +1258,7 @@
         "price_date": "2026-12-04",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": 1.72,
+        "intra_pct": 1.7,
         "rs1m": -1.133,
         "trend_grade": "C",
         "tradingview_symbol": "NYSE:CI"
