@@ -416,6 +416,15 @@ def resolve_tradingview_symbol(ticker: str, exchange_code: Any) -> tuple[str | N
     return None, ticker
 
 
+def symbol_name(ticker: str, *candidates: Any) -> str:
+    """A blank or echoed symbol must not hide a usable name."""
+    for candidate in candidates:
+        name = sanitize_name(candidate, "")
+        if name and name.upper() != ticker.upper():
+            return name
+    return ticker
+
+
 def fetch_symbol_identity(display_tickers: list[str]) -> dict[str, dict[str, Any]]:
     """
     Resolve lightweight per-symbol identity payload:
@@ -452,11 +461,9 @@ def fetch_symbol_identity(display_tickers: list[str]) -> dict[str, dict[str, Any
         if not exchange_code and isinstance(info, dict):
             exchange_code = info.get("exchange")
 
-        yf_name = None
-        if isinstance(info, dict):
-            yf_name = info.get("longName") or info.get("shortName")
-
-        name = sanitize_name(yf_name, fallback_name)
+        if not isinstance(info, dict):
+            info = {}
+        name = symbol_name(ticker, info.get("longName"), info.get("shortName"), fallback_name)
         exchange_hint, tradingview_symbol = resolve_tradingview_symbol(ticker, exchange_code)
         identity[ticker] = {
             "name": name,
@@ -863,6 +870,21 @@ def universe_candidate_ok(row: dict[str, Any], frame: pd.DataFrame | None) -> bo
                 return False
 
     return True
+
+
+def enrich_leaderboard(rows: list[dict[str, Any]]) -> None:
+    """Resolve labels only after selecting and ordering the ranked rows."""
+    path = Path(__file__).resolve().parents[1] / "data" / "leaderboard_names.json"
+    names = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    identities = fetch_symbol_identity([row["ticker"] for row in rows])
+    for row in rows:
+        ticker = row["ticker"]
+        identity = identities.get(ticker, {})
+        name = symbol_name(ticker, identity.get("name"), row.get("name"), names.get(ticker))
+        row["name"] = name
+        row["short_name"] = build_short_name(name, ticker)
+        row["exchange_hint"] = identity.get("exchange_hint")
+        row["tradingview_symbol"] = identity.get("tradingview_symbol", ticker)
 
 
 def leaderboard_meta_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -1349,19 +1371,9 @@ def build_data(output_dir: Path) -> None:
     leaders_universe_rows = sorted(eligible_universe_rows, key=lambda row: row["rs1m"], reverse=True)[:UNIVERSE_LEADERS_COUNT]
     lagging_universe_rows = sorted(eligible_universe_rows, key=lambda row: row["rs1m"])[:UNIVERSE_LAGGARDS_COUNT]
 
-    # Resolve yfinance identity for displayed leaderboard entries.
-    leaderboard_tickers = list(dict.fromkeys([row["ticker"] for row in leaders_universe_rows + lagging_universe_rows]))
-    leaderboard_identity = fetch_symbol_identity(leaderboard_tickers)
-    for row in leaders_universe_rows + lagging_universe_rows:
-        identity = leaderboard_identity.get(row["ticker"], {})
-        resolved_name = sanitize_name(identity.get("name"), row["ticker"])
-        row["name"] = resolved_name
-        row["short_name"] = build_short_name(resolved_name, row["ticker"])
-        row["exchange_hint"] = identity.get("exchange_hint")
-        row["tradingview_symbol"] = identity.get("tradingview_symbol", row["ticker"])
-
     # Charts for universe rows are generated only for displayed leaders/lagging entries.
     chart_rows = leaders_universe_rows + lagging_universe_rows
+    enrich_leaderboard(chart_rows)
     for row in chart_rows:
         ensure_row_chart(row, daily_frames, spy_close, mini_chart_dir)
 
