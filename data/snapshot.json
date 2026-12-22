@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T21:42:26+00:00",
+  "generated_at_utc": "2026-12-22T02:53:57+00:00",
   "benchmark": "SPY",
   "columns": [
     {
@@ -91,7 +91,7 @@
           "ticker": "SPY",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:SPY",
-          "name": "State Street SPDR S&P 500 ETF Trust",
+          "name": "S&P 500 ETF",
           "short_name": "S&P 500",
           "last": 731.48,
           "price_date": "2026-12-21",
@@ -112,13 +112,13 @@
             "short": "SPXS"
           },
           "mini_rs_chart": "data/mini_rs/SPY.png",
-          "volume_ratio": 0.81
+          "volume_ratio": 0.86
         },
         {
           "ticker": "TLT",
           "exchange_hint": "NASDAQ",
           "tradingview_symbol": "NASDAQ:TLT",
-          "name": "iShares 20+ Year Treasury Bond ETF",
+          "name": "20+ Year Treasury Bond ETF",
           "short_name": "20+ Year Treasury Bond",
           "last": 79.98,
           "price_date": "2026-12-21",
@@ -143,9 +143,9 @@
         },
         {
           "ticker": "IEF",
-          "exchange_hint": "NASDAQ",
-          "tradingview_symbol": "NASDAQ:IEF",
-          "name": "iShares 7-10 Year Treasury Bond ETF",
+          "exchange_hint": null,
+          "tradingview_symbol": "IEF",
+          "name": "7-10 Year Treasury Bond ETF",
           "short_name": "7-10 Year Treasury Bond",
           "last": 90.72,
           "price_date": "2026-12-21",
@@ -166,14 +166,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/IEF.png",
-          "volume_ratio": 0.7
+          "volume_ratio": 0.71
         },
         {
           "ticker": "HYG",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:HYG",
-          "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
-          "short_name": "iBoxx $ High Yield Corp\u2026",
+          "exchange_hint": null,
+          "tradingview_symbol": "HYG",
+          "name": "iShares iBoxx High Yield Corp Bond ETF",
+          "short_name": "iBoxx High Yield Corp B\u2026",
           "last": 76.16,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -201,17 +201,17 @@
           "tradingview_symbol": "TVC:DXY",
           "name": "US Dollar Index",
           "short_name": "US Dollar",
-          "last": 106.19,
+          "last": 106.26,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
           "price_status": "current",
-          "intra_pct": -0.09,
-          "d1_pct": -0.09,
-          "d5_pct": 0.26,
-          "d20_pct": 2.29,
-          "atr_pct": 0.56,
-          "dist50_atr": 4.57,
-          "rs1m": -2.18,
+          "intra_pct": -0.03,
+          "d1_pct": -0.03,
+          "d5_pct": 0.32,
+          "d20_pct": 2.36,
+          "atr_pct": 0.55,
+          "dist50_atr": 4.81,
+          "rs1m": -2.15,
           "trend_grade": "A",
           "above_20d": true,
           "above_50d": true,
@@ -253,8 +253,8 @@
           "ticker": "^VIX9D",
           "exchange_hint": null,
           "tradingview_symbol": "CBOE:VIX9D",
-          "name": "CBOE S&P 500 9 Day Volatility I",
-          "short_name": "CBOE S&P 500 9 Day Vola\u2026",
+          "name": "CBOE 9-Day Volatility Index",
+          "short_name": "CBOE 9-Day Volatility",
           "last": 14.83,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -280,8 +280,8 @@
           "ticker": "^TNX",
           "exchange_hint": null,
           "tradingview_symbol": "TVC:US10Y",
-          "name": "CBOE Interest Rate 10 Year T Note",
-          "short_name": "CBOE Interest Rate 10 Y\u2026",
+          "name": "US 10-Year Treasury Yield",
+          "short_name": "US 10-Year Treasury Yie\u2026",
           "last": 5.01,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -312,8 +312,8 @@
           "ticker": "XLK",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLK",
-          "name": "State Street Technology Select Sector SPDR ETF",
-          "short_name": "Technology",
+          "name": "Technology Select Sector SPDR",
+          "short_name": "Technology Select Secto\u2026",
           "last": 168.59,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -333,14 +333,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLK.png",
-          "volume_ratio": 0.69
+          "volume_ratio": 0.72
         },
         {
           "ticker": "XLF",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLF",
-          "name": "State Street Financial Select Sector SPDR ETF",
-          "short_name": "Financial",
+          "name": "Financial Select Sector SPDR",
+          "short_name": "Financial Select Sector\u2026",
           "last": 54.95,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -360,14 +360,14 @@
             "short": "FAZ"
           },
           "mini_rs_chart": "data/mini_rs/XLF.png",
-          "volume_ratio": 0.88
+          "volume_ratio": 0.9
         },
         {
           "ticker": "XLE",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLE",
-          "name": "State Street Energy Select Sector SPDR ETF",
-          "short_name": "Energy",
+          "name": "Energy Select Sector SPDR",
+          "short_name": "Energy Select Sector SP\u2026",
           "last": 60.55,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -377,7 +377,7 @@
           "d5_pct": 3.89,
           "d20_pct": 0.07,
           "atr_pct": 2.04,
-          "dist50_atr": -2.58,
+          "dist50_atr": -2.57,
           "rs1m": -0.807,
           "trend_grade": "C",
           "above_20d": false,
@@ -393,8 +393,8 @@
           "ticker": "XLV",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLV",
-          "name": "State Street Health Care Select Sector SPDR ETF",
-          "short_name": "Health Care",
+          "name": "Health Care Select Sector SPDR",
+          "short_name": "Health Care Select Sect\u2026",
           "last": 178.06,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -414,14 +414,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLV.png",
-          "volume_ratio": 0.78
+          "volume_ratio": 0.79
         },
         {
           "ticker": "XLI",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLI",
-          "name": "State Street Industrial Select Sector SPDR ETF",
-          "short_name": "Industrial",
+          "name": "Industrial Select Sector SPDR",
+          "short_name": "Industrial Select Secto\u2026",
           "last": 166.75,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -447,8 +447,8 @@
           "ticker": "XLY",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLY",
-          "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
-          "short_name": "Consumer Discretionary",
+          "name": "Consumer Discretionary Select Sector SPDR",
+          "short_name": "Consumer Discretionary\u2026",
           "last": 117.54,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -468,14 +468,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLY.png",
-          "volume_ratio": 0.7
+          "volume_ratio": 0.78
         },
         {
           "ticker": "XLP",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLP",
-          "name": "State Street Consumer Staples Select Sector SPDR ETF",
-          "short_name": "Consumer Staples",
+          "name": "Consumer Staples Select Sector SPDR",
+          "short_name": "Consumer Staples Select\u2026",
           "last": 87.26,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -495,14 +495,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLP.png",
-          "volume_ratio": 0.91
+          "volume_ratio": 0.92
         },
         {
           "ticker": "XLU",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLU",
-          "name": "State Street Utilities Select Sector SPDR ETF",
-          "short_name": "Utilities",
+          "name": "Utilities Select Sector SPDR",
+          "short_name": "Utilities Select Sector\u2026",
           "last": 42.84,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -522,14 +522,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLU.png",
-          "volume_ratio": 0.67
+          "volume_ratio": 0.68
         },
         {
           "ticker": "XLB",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLB",
-          "name": "State Street Materials Select Sector SPDR ETF",
-          "short_name": "Materials",
+          "name": "Materials Select Sector SPDR",
+          "short_name": "Materials Select Sector\u2026",
           "last": 48.85,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -549,14 +549,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLB.png",
-          "volume_ratio": 0.74
+          "volume_ratio": 0.75
         },
         {
           "ticker": "XLRE",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLRE",
-          "name": "State Street Real Estate Select Sector SPDR ETF",
-          "short_name": "Real Estate",
+          "name": "Real Estate Select Sector SPDR",
+          "short_name": "Real Estate Select Sect\u2026",
           "last": 43.94,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -576,14 +576,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLRE.png",
-          "volume_ratio": 0.85
+          "volume_ratio": 0.88
         },
         {
           "ticker": "XLC",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLC",
-          "name": "State Street Communication Services Select Sector SPDR ETF",
-          "short_name": "Communication Services",
+          "name": "Communication Services Select Sector SPDR",
+          "short_name": "Communication Services\u2026",
           "last": 115.23,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -603,7 +603,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLC.png",
-          "volume_ratio": 1.57
+          "volume_ratio": 1.58
         }
       ]
     },
@@ -635,7 +635,7 @@
             "short": "SQQQ"
           },
           "mini_rs_chart": "data/mini_rs/QQQ.png",
-          "volume_ratio": 0.84
+          "volume_ratio": 0.85
         },
         {
           "ticker": "IWM",
@@ -662,12 +662,12 @@
             "short": "TZA"
           },
           "mini_rs_chart": "data/mini_rs/IWM.png",
-          "volume_ratio": 0.9
+          "volume_ratio": 0.92
         },
         {
           "ticker": "IWF",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:IWF",
+          "exchange_hint": null,
+          "tradingview_symbol": "IWF",
           "name": "iShares Russell 1000 Growth ETF",
           "short_name": "Russell 1000 Growth",
           "last": 113.65,
@@ -693,8 +693,8 @@
         },
         {
           "ticker": "IWD",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:IWD",
+          "exchange_hint": null,
+          "tradingview_symbol": "IWD",
           "name": "iShares Russell 1000 Value ETF",
           "short_name": "Russell 1000 Value",
           "last": 251.73,
@@ -716,7 +716,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/IWD.png",
-          "volume_ratio": 1.3
+          "volume_ratio": 1.31
         },
         {
           "ticker": "MTUM",
@@ -779,8 +779,8 @@
       "rows": [
         {
           "ticker": "SMH",
-          "exchange_hint": "NASDAQ",
-          "tradingview_symbol": "NASDAQ:SMH",
+          "exchange_hint": null,
+          "tradingview_symbol": "SMH",
           "name": "VanEck Semiconductor ETF",
           "short_name": "Semiconductor",
           "last": 465.93,
@@ -802,12 +802,12 @@
             "short": "SOXS"
           },
           "mini_rs_chart": "data/mini_rs/SMH.png",
-          "volume_ratio": 0.74
+          "volume_ratio": 0.77
         },
         {
           "ticker": "SOXX",
-          "exchange_hint": "NASDAQ",
-          "tradingview_symbol": "NASDAQ:SOXX",
+          "exchange_hint": null,
+          "tradingview_symbol": "SOXX",
           "name": "iShares Semiconductor ETF",
           "short_name": "Semiconductor",
           "last": 147.52,
@@ -829,7 +829,7 @@
             "short": "SOXS"
           },
           "mini_rs_chart": "data/mini_rs/SOXX.png",
-          "volume_ratio": 0.95
+          "volume_ratio": 0.97
         },
         {
           "ticker": "IGV",
@@ -856,12 +856,12 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/IGV.png",
-          "volume_ratio": 0.65
+          "volume_ratio": 0.69
         },
         {
           "ticker": "SKYY",
-          "exchange_hint": "NASDAQ",
-          "tradingview_symbol": "NASDAQ:SKYY",
+          "exchange_hint": null,
+          "tradingview_symbol": "SKYY",
           "name": "First Trust Cloud Computing ETF",
           "short_name": "Cloud Computing",
           "last": 161.49,
@@ -887,8 +887,8 @@
         },
         {
           "ticker": "AIQ",
-          "exchange_hint": "NASDAQ",
-          "tradingview_symbol": "NASDAQ:AIQ",
+          "exchange_hint": null,
+          "tradingview_symbol": "AIQ",
           "name": "Global X Artificial Intelligence & Technology ETF",
           "short_name": "Artificial Intelligence\u2026",
           "last": 59.56,
@@ -916,8 +916,8 @@
           "ticker": "PAVE",
           "exchange_hint": null,
           "tradingview_symbol": "PAVE",
-          "name": "Global X U.S. Infrastructure Development ETF",
-          "short_name": "U.S. Infrastructure Dev\u2026",
+          "name": "Global X US Infrastructure Development ETF",
+          "short_name": "US Infrastructure Devel\u2026",
           "last": 52.6,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -948,8 +948,8 @@
           "ticker": "XLP",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLP",
-          "name": "State Street Consumer Staples Select Sector SPDR ETF",
-          "short_name": "Consumer Staples",
+          "name": "Consumer Staples Select Sector SPDR",
+          "short_name": "Consumer Staples Select\u2026",
           "last": 87.26,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -969,14 +969,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLP.png",
-          "volume_ratio": 0.91
+          "volume_ratio": 0.92
         },
         {
           "ticker": "XLU",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLU",
-          "name": "State Street Utilities Select Sector SPDR ETF",
-          "short_name": "Utilities",
+          "name": "Utilities Select Sector SPDR",
+          "short_name": "Utilities Select Sector\u2026",
           "last": 42.84,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -996,14 +996,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLU.png",
-          "volume_ratio": 0.67
+          "volume_ratio": 0.68
         },
         {
           "ticker": "XLV",
           "exchange_hint": "AMEX",
           "tradingview_symbol": "AMEX:XLV",
-          "name": "State Street Health Care Select Sector SPDR ETF",
-          "short_name": "Health Care",
+          "name": "Health Care Select Sector SPDR",
+          "short_name": "Health Care Select Sect\u2026",
           "last": 178.06,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -1023,7 +1023,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLV.png",
-          "volume_ratio": 0.78
+          "volume_ratio": 0.79
         },
         {
           "ticker": "USMV",
@@ -1054,8 +1054,8 @@
         },
         {
           "ticker": "SPLV",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:SPLV",
+          "exchange_hint": null,
+          "tradingview_symbol": "SPLV",
           "name": "Invesco S&P 500 Low Volatility ETF",
           "short_name": "S&P 500 Low Volatility",
           "last": 74.58,
@@ -1077,13 +1077,13 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/SPLV.png",
-          "volume_ratio": 0.76
+          "volume_ratio": 0.78
         },
         {
           "ticker": "BIL",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:BIL",
-          "name": "State Street SPDR Bloomberg 1-3 Month T-Bill ETF",
+          "exchange_hint": null,
+          "tradingview_symbol": "BIL",
+          "name": "SPDR Bloomberg 1-3 Month T-Bill ETF",
           "short_name": "Bloomberg 1-3 Month T-B\u2026",
           "last": 91.58,
           "price_date": "2026-12-21",
@@ -1104,7 +1104,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/BIL.png",
-          "volume_ratio": 1.67
+          "volume_ratio": 1.68
         }
       ]
     },
@@ -1136,7 +1136,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/GLD.png",
-          "volume_ratio": 0.72
+          "volume_ratio": 0.75
         },
         {
           "ticker": "SLV",
@@ -1163,14 +1163,14 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/SLV.png",
-          "volume_ratio": 0.66
+          "volume_ratio": 0.67
         },
         {
           "ticker": "USO",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:USO",
-          "name": "United States Oil Fund, LP",
-          "short_name": "United States Oil , LP",
+          "exchange_hint": null,
+          "tradingview_symbol": "USO",
+          "name": "United States Oil Fund",
+          "short_name": "United States Oil",
           "last": 137.94,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -1190,12 +1190,12 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/USO.png",
-          "volume_ratio": 0.55
+          "volume_ratio": 0.58
         },
         {
           "ticker": "DBC",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:DBC",
+          "exchange_hint": null,
+          "tradingview_symbol": "DBC",
           "name": "Invesco DB Commodity Index Tracking Fund",
           "short_name": "DB Commodity Tracking",
           "last": 28.46,
@@ -1207,7 +1207,7 @@
           "d5_pct": -0.14,
           "d20_pct": -2.93,
           "atr_pct": 1.4,
-          "dist50_atr": -6.47,
+          "dist50_atr": -6.48,
           "rs1m": -1.738,
           "trend_grade": "C",
           "above_20d": false,
@@ -1221,10 +1221,10 @@
         },
         {
           "ticker": "VNQ",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:VNQ",
-          "name": "Vanguard Real Estate Index Fund ETF Shares",
-          "short_name": "Real Estate Shares",
+          "exchange_hint": null,
+          "tradingview_symbol": "VNQ",
+          "name": "Vanguard Real Estate ETF",
+          "short_name": "Real Estate",
           "last": 95.44,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -1244,12 +1244,12 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/VNQ.png",
-          "volume_ratio": 0.91
+          "volume_ratio": 0.93
         },
         {
           "ticker": "REET",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:REET",
+          "exchange_hint": null,
+          "tradingview_symbol": "REET",
           "name": "iShares Global REIT ETF",
           "short_name": "Global REIT",
           "last": 26.49,
@@ -1260,7 +1260,7 @@
           "d1_pct": 0.34,
           "d5_pct": -0.3,
           "d20_pct": 1.42,
-          "atr_pct": 1.13,
+          "atr_pct": 1.14,
           "dist50_atr": -0.15,
           "rs1m": -1.251,
           "trend_grade": "C",
@@ -1275,10 +1275,10 @@
         },
         {
           "ticker": "TIP",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:TIP",
-          "name": "iShares TIPS Bond ETF",
-          "short_name": "TIPS Bond",
+          "exchange_hint": null,
+          "tradingview_symbol": "TIP",
+          "name": "TIPS",
+          "short_name": "TIPS",
           "last": 104.08,
           "price_date": "2026-12-21",
           "price_source": "yfinance batch download",
@@ -1288,7 +1288,7 @@
           "d5_pct": -1.02,
           "d20_pct": -1.57,
           "atr_pct": 0.31,
-          "dist50_atr": -3.71,
+          "dist50_atr": -3.72,
           "rs1m": -4.895,
           "trend_grade": "C",
           "above_20d": false,
@@ -1298,7 +1298,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/TIP.png",
-          "volume_ratio": 1.1
+          "volume_ratio": 1.12
         }
       ]
     },
@@ -1307,8 +1307,8 @@
       "rows": [
         {
           "ticker": "EFA",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:EFA",
+          "exchange_hint": null,
+          "tradingview_symbol": "EFA",
           "name": "iShares MSCI EAFE ETF",
           "short_name": "MSCI EAFE",
           "last": 98.63,
@@ -1330,12 +1330,12 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/EFA.png",
-          "volume_ratio": 0.73
+          "volume_ratio": 0.74
         },
         {
           "ticker": "EEM",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:EEM",
+          "exchange_hint": null,
+          "tradingview_symbol": "EEM",
           "name": "iShares MSCI Emerging Markets ETF",
           "short_name": "MSCI Emerging Markets",
           "last": 57.54,
@@ -1361,8 +1361,8 @@
         },
         {
           "ticker": "EWJ",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:EWJ",
+          "exchange_hint": null,
+          "tradingview_symbol": "EWJ",
           "name": "iShares MSCI Japan ETF",
           "short_name": "MSCI Japan",
           "last": 89.44,
@@ -1388,8 +1388,8 @@
         },
         {
           "ticker": "EWZ",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:EWZ",
+          "exchange_hint": null,
+          "tradingview_symbol": "EWZ",
           "name": "iShares MSCI Brazil ETF",
           "short_name": "MSCI Brazil",
           "last": 30.13,
@@ -1411,7 +1411,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/EWZ.png",
-          "volume_ratio": 0.56
+          "volume_ratio": 0.59
         },
         {
           "ticker": "INDA",
@@ -1442,8 +1442,8 @@
         },
         {
           "ticker": "FXI",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:FXI",
+          "exchange_hint": null,
+          "tradingview_symbol": "FXI",
           "name": "iShares China Large-Cap ETF",
           "short_name": "China Large-Cap",
           "last": 30.89,
@@ -1455,7 +1455,7 @@
           "d5_pct": -0.55,
           "d20_pct": -1.09,
           "atr_pct": 1.36,
-          "dist50_atr": -3.8,
+          "dist50_atr": -3.79,
           "rs1m": -1.394,
           "trend_grade": "C",
           "above_20d": false,
@@ -1465,12 +1465,12 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/FXI.png",
-          "volume_ratio": 0.96
+          "volume_ratio": 1.03
         },
         {
           "ticker": "VGK",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:VGK",
+          "exchange_hint": null,
+          "tradingview_symbol": "VGK",
           "name": "Vanguard FTSE Europe ETF",
           "short_name": "FTSE Europe",
           "last": 83.54,
@@ -1496,8 +1496,8 @@
         },
         {
           "ticker": "EWC",
-          "exchange_hint": "NYSEARCA",
-          "tradingview_symbol": "NYSEARCA:EWC",
+          "exchange_hint": null,
+          "tradingview_symbol": "EWC",
           "name": "iShares MSCI Canada ETF",
           "short_name": "MSCI Canada",
           "last": 56.96,
@@ -1508,7 +1508,7 @@
           "d1_pct": 0.74,
           "d5_pct": 1.17,
           "d20_pct": 3.77,
-          "atr_pct": 1.42,
+          "atr_pct": 1.43,
           "dist50_atr": -2.43,
           "rs1m": -0.44,
           "trend_grade": "C",

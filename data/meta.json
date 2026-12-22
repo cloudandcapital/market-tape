@@ -1,6 +1,6 @@
 {
   "app": "CLOUD & CAPITAL - Market Tape",
-  "generated_at_utc": "2026-12-21T21:42:26+00:00",
+  "generated_at_utc": "2026-12-22T02:53:57+00:00",
   "benchmark": "SPY",
   "group_count": 7,
   "instrument_count": 48,
@@ -9,17 +9,17 @@
     "sectors": [
       {
         "ticker": "XLC",
-        "name": "State Street Communication Services Select Sector SPDR ETF",
+        "name": "Communication Services Select Sector SPDR",
         "rs1m": 1.382
       },
       {
         "ticker": "XLK",
-        "name": "State Street Technology Select Sector SPDR ETF",
+        "name": "Technology Select Sector SPDR",
         "rs1m": 0.515
       },
       {
         "ticker": "XLI",
-        "name": "State Street Industrial Select Sector SPDR ETF",
+        "name": "Industrial Select Sector SPDR",
         "rs1m": 0.082
       }
     ],
@@ -70,13 +70,13 @@
     "tickers_total": 339,
     "tickers_used": 331,
     "filtered_out_count": 8,
-    "generated_at_utc": "2026-12-21T21:42:26+00:00",
+    "generated_at_utc": "2026-12-22T02:53:57+00:00",
     "data_quality": [
       {
         "ticker": "MKTX",
         "source_ticker": "MKTX",
         "price": 167.12,
-        "price_date": "2026-12-18",
+        "price_date": "2026-12-17",
         "price_source": "yfinance batch download",
         "price_status": "stale"
       },
@@ -103,7 +103,7 @@
         "intra_pct": 1.13,
         "rs1m": 3.138,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:AXON"
+        "tradingview_symbol": "AXON"
       },
       {
         "ticker": "CSCO",
@@ -116,7 +116,7 @@
         "intra_pct": 0.4,
         "rs1m": 3.057,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:CSCO"
+        "tradingview_symbol": "CSCO"
       },
       {
         "ticker": "FTNT",
@@ -129,7 +129,7 @@
         "intra_pct": 2.81,
         "rs1m": 2.662,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FTNT"
+        "tradingview_symbol": "FTNT"
       },
       {
         "ticker": "FFIV",
@@ -142,7 +142,7 @@
         "intra_pct": -0.08,
         "rs1m": 2.161,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FFIV"
+        "tradingview_symbol": "FFIV"
       },
       {
         "ticker": "PANW",
@@ -155,7 +155,7 @@
         "intra_pct": 1.17,
         "rs1m": 2.016,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:PANW"
+        "tradingview_symbol": "PANW"
       },
       {
         "ticker": "META",
@@ -168,7 +168,7 @@
         "intra_pct": 1.38,
         "rs1m": 1.892,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:META"
+        "tradingview_symbol": "META"
       },
       {
         "ticker": "ANET",
@@ -181,7 +181,7 @@
         "intra_pct": 1.96,
         "rs1m": 1.847,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:ANET"
+        "tradingview_symbol": "ANET"
       },
       {
         "ticker": "CHTR",
@@ -194,7 +194,7 @@
         "intra_pct": -4.89,
         "rs1m": 1.57,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:CHTR"
+        "tradingview_symbol": "CHTR"
       },
       {
         "ticker": "IBM",
@@ -207,7 +207,7 @@
         "intra_pct": 1.79,
         "rs1m": 1.547,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:IBM"
+        "tradingview_symbol": "IBM"
       },
       {
         "ticker": "AVGO",
@@ -217,10 +217,10 @@
         "price_date": "2026-12-21",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": 2.29,
+        "intra_pct": 2.27,
         "rs1m": 1.542,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:AVGO"
+        "tradingview_symbol": "AVGO"
       },
       {
         "ticker": "ILMN",
@@ -233,7 +233,7 @@
         "intra_pct": 1.86,
         "rs1m": 1.278,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:ILMN"
+        "tradingview_symbol": "ILMN"
       },
       {
         "ticker": "JBL",
@@ -246,7 +246,7 @@
         "intra_pct": -0.5,
         "rs1m": 1.26,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:JBL"
+        "tradingview_symbol": "JBL"
       },
       {
         "ticker": "KEYS",
@@ -259,7 +259,7 @@
         "intra_pct": -1.1,
         "rs1m": 1.207,
         "trend_grade": "B",
-        "tradingview_symbol": "NYSE:KEYS"
+        "tradingview_symbol": "KEYS"
       },
       {
         "ticker": "FOXA",
@@ -272,7 +272,7 @@
         "intra_pct": 4.88,
         "rs1m": 1.174,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FOXA"
+        "tradingview_symbol": "FOXA"
       },
       {
         "ticker": "HWM",
@@ -285,7 +285,7 @@
         "intra_pct": 2.55,
         "rs1m": 1.162,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:HWM"
+        "tradingview_symbol": "HWM"
       },
       {
         "ticker": "FOX",
@@ -298,7 +298,7 @@
         "intra_pct": 4.87,
         "rs1m": 1.153,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FOX"
+        "tradingview_symbol": "FOX"
       },
       {
         "ticker": "DDOG",
@@ -311,7 +311,7 @@
         "intra_pct": 0.5,
         "rs1m": 1.101,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:DDOG"
+        "tradingview_symbol": "DDOG"
       },
       {
         "ticker": "MRNA",
@@ -324,7 +324,7 @@
         "intra_pct": 1.96,
         "rs1m": 1.029,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:MRNA"
+        "tradingview_symbol": "MRNA"
       },
       {
         "ticker": "STX",
@@ -334,10 +334,10 @@
         "price_date": "2026-12-21",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": -0.36,
+        "intra_pct": -0.37,
         "rs1m": 0.971,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:STX"
+        "tradingview_symbol": "STX"
       },
       {
         "ticker": "MOS",
@@ -350,7 +350,7 @@
         "intra_pct": 2.69,
         "rs1m": 0.961,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:MOS"
+        "tradingview_symbol": "MOS"
       },
       {
         "ticker": "HII",
@@ -363,7 +363,7 @@
         "intra_pct": 3.07,
         "rs1m": 0.959,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:HII"
+        "tradingview_symbol": "HII"
       },
       {
         "ticker": "NCLH",
@@ -376,7 +376,7 @@
         "intra_pct": -1.38,
         "rs1m": 0.933,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:NCLH"
+        "tradingview_symbol": "NCLH"
       },
       {
         "ticker": "KMX",
@@ -389,7 +389,7 @@
         "intra_pct": -2.16,
         "rs1m": 0.893,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:KMX"
+        "tradingview_symbol": "KMX"
       },
       {
         "ticker": "MU",
@@ -402,7 +402,7 @@
         "intra_pct": -0.69,
         "rs1m": 0.889,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:MU"
+        "tradingview_symbol": "MU"
       },
       {
         "ticker": "SNPS",
@@ -415,7 +415,7 @@
         "intra_pct": -1.76,
         "rs1m": 0.799,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:SNPS"
+        "tradingview_symbol": "SNPS"
       }
     ],
     "laggards": [
@@ -430,7 +430,7 @@
         "intra_pct": 0.33,
         "rs1m": -4.961,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:PTC"
+        "tradingview_symbol": "PTC"
       },
       {
         "ticker": "FE",
@@ -443,7 +443,7 @@
         "intra_pct": 0.47,
         "rs1m": -2.899,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:FE"
+        "tradingview_symbol": "FE"
       },
       {
         "ticker": "EXC",
@@ -456,7 +456,7 @@
         "intra_pct": -0.1,
         "rs1m": -2.89,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:EXC"
+        "tradingview_symbol": "EXC"
       },
       {
         "ticker": "L",
@@ -469,7 +469,7 @@
         "intra_pct": 0.75,
         "rs1m": -2.735,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:L"
+        "tradingview_symbol": "L"
       },
       {
         "ticker": "DUK",
@@ -482,7 +482,7 @@
         "intra_pct": 0.13,
         "rs1m": -2.72,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:DUK"
+        "tradingview_symbol": "DUK"
       },
       {
         "ticker": "MTB",
@@ -495,7 +495,7 @@
         "intra_pct": -0.4,
         "rs1m": -2.666,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:MTB"
+        "tradingview_symbol": "MTB"
       },
       {
         "ticker": "HIG",
@@ -508,7 +508,7 @@
         "intra_pct": 1.02,
         "rs1m": -2.639,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:HIG"
+        "tradingview_symbol": "HIG"
       },
       {
         "ticker": "MDLZ",
@@ -521,7 +521,7 @@
         "intra_pct": -0.64,
         "rs1m": -2.632,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:MDLZ"
+        "tradingview_symbol": "MDLZ"
       },
       {
         "ticker": "COST",
@@ -534,7 +534,7 @@
         "intra_pct": -1.02,
         "rs1m": -2.56,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:COST"
+        "tradingview_symbol": "COST"
       },
       {
         "ticker": "CL",
@@ -547,7 +547,7 @@
         "intra_pct": -0.72,
         "rs1m": -2.531,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:CL"
+        "tradingview_symbol": "CL"
       },
       {
         "ticker": "KO",
@@ -560,7 +560,7 @@
         "intra_pct": -0.65,
         "rs1m": -2.515,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:KO"
+        "tradingview_symbol": "KO"
       },
       {
         "ticker": "LEN",
@@ -573,7 +573,7 @@
         "intra_pct": -1.78,
         "rs1m": -2.46,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:LEN"
+        "tradingview_symbol": "LEN"
       },
       {
         "ticker": "EG",
@@ -586,7 +586,7 @@
         "intra_pct": 0.43,
         "rs1m": -2.41,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:EG"
+        "tradingview_symbol": "EG"
       },
       {
         "ticker": "CAG",
@@ -599,7 +599,7 @@
         "intra_pct": -1.2,
         "rs1m": -2.344,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:CAG"
+        "tradingview_symbol": "CAG"
       },
       {
         "ticker": "ADM",
@@ -612,7 +612,7 @@
         "intra_pct": -0.54,
         "rs1m": -2.262,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:ADM"
+        "tradingview_symbol": "ADM"
       },
       {
         "ticker": "RF",
@@ -625,7 +625,7 @@
         "intra_pct": -0.21,
         "rs1m": -2.237,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:RF"
+        "tradingview_symbol": "RF"
       },
       {
         "ticker": "PPL",
@@ -638,7 +638,7 @@
         "intra_pct": -0.03,
         "rs1m": -2.214,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:PPL"
+        "tradingview_symbol": "PPL"
       },
       {
         "ticker": "AFL",
@@ -651,7 +651,7 @@
         "intra_pct": 0.24,
         "rs1m": -2.21,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:AFL"
+        "tradingview_symbol": "AFL"
       },
       {
         "ticker": "ES",
@@ -664,7 +664,7 @@
         "intra_pct": -1.39,
         "rs1m": -2.204,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:ES"
+        "tradingview_symbol": "ES"
       },
       {
         "ticker": "LNT",
@@ -677,7 +677,7 @@
         "intra_pct": 0.37,
         "rs1m": -2.178,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:LNT"
+        "tradingview_symbol": "LNT"
       },
       {
         "ticker": "WM",
@@ -690,7 +690,7 @@
         "intra_pct": -0.4,
         "rs1m": -2.17,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:WM"
+        "tradingview_symbol": "WM"
       },
       {
         "ticker": "HRL",
@@ -703,7 +703,7 @@
         "intra_pct": 0.6,
         "rs1m": -2.153,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:HRL"
+        "tradingview_symbol": "HRL"
       },
       {
         "ticker": "JNJ",
@@ -716,7 +716,7 @@
         "intra_pct": 0.1,
         "rs1m": -2.127,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:JNJ"
+        "tradingview_symbol": "JNJ"
       },
       {
         "ticker": "EVRG",
@@ -729,7 +729,7 @@
         "intra_pct": 1.13,
         "rs1m": -2.127,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:EVRG"
+        "tradingview_symbol": "EVRG"
       },
       {
         "ticker": "WMT",
@@ -742,7 +742,7 @@
         "intra_pct": -0.15,
         "rs1m": -2.12,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:WMT"
+        "tradingview_symbol": "WMT"
       }
     ],
     "universe_count": 331
@@ -760,7 +760,7 @@
         "intra_pct": 1.13,
         "rs1m": 3.138,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:AXON"
+        "tradingview_symbol": "AXON"
       },
       {
         "ticker": "CSCO",
@@ -773,7 +773,7 @@
         "intra_pct": 0.4,
         "rs1m": 3.057,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:CSCO"
+        "tradingview_symbol": "CSCO"
       },
       {
         "ticker": "FTNT",
@@ -786,7 +786,7 @@
         "intra_pct": 2.81,
         "rs1m": 2.662,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FTNT"
+        "tradingview_symbol": "FTNT"
       },
       {
         "ticker": "FFIV",
@@ -799,7 +799,7 @@
         "intra_pct": -0.08,
         "rs1m": 2.161,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FFIV"
+        "tradingview_symbol": "FFIV"
       },
       {
         "ticker": "PANW",
@@ -812,7 +812,7 @@
         "intra_pct": 1.17,
         "rs1m": 2.016,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:PANW"
+        "tradingview_symbol": "PANW"
       },
       {
         "ticker": "META",
@@ -825,7 +825,7 @@
         "intra_pct": 1.38,
         "rs1m": 1.892,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:META"
+        "tradingview_symbol": "META"
       },
       {
         "ticker": "ANET",
@@ -838,7 +838,7 @@
         "intra_pct": 1.96,
         "rs1m": 1.847,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:ANET"
+        "tradingview_symbol": "ANET"
       },
       {
         "ticker": "CHTR",
@@ -851,7 +851,7 @@
         "intra_pct": -4.89,
         "rs1m": 1.57,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:CHTR"
+        "tradingview_symbol": "CHTR"
       },
       {
         "ticker": "IBM",
@@ -864,7 +864,7 @@
         "intra_pct": 1.79,
         "rs1m": 1.547,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:IBM"
+        "tradingview_symbol": "IBM"
       },
       {
         "ticker": "AVGO",
@@ -874,10 +874,10 @@
         "price_date": "2026-12-21",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": 2.29,
+        "intra_pct": 2.27,
         "rs1m": 1.542,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:AVGO"
+        "tradingview_symbol": "AVGO"
       },
       {
         "ticker": "ILMN",
@@ -890,7 +890,7 @@
         "intra_pct": 1.86,
         "rs1m": 1.278,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:ILMN"
+        "tradingview_symbol": "ILMN"
       },
       {
         "ticker": "JBL",
@@ -903,7 +903,7 @@
         "intra_pct": -0.5,
         "rs1m": 1.26,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:JBL"
+        "tradingview_symbol": "JBL"
       },
       {
         "ticker": "KEYS",
@@ -916,7 +916,7 @@
         "intra_pct": -1.1,
         "rs1m": 1.207,
         "trend_grade": "B",
-        "tradingview_symbol": "NYSE:KEYS"
+        "tradingview_symbol": "KEYS"
       },
       {
         "ticker": "FOXA",
@@ -929,7 +929,7 @@
         "intra_pct": 4.88,
         "rs1m": 1.174,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FOXA"
+        "tradingview_symbol": "FOXA"
       },
       {
         "ticker": "HWM",
@@ -942,7 +942,7 @@
         "intra_pct": 2.55,
         "rs1m": 1.162,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:HWM"
+        "tradingview_symbol": "HWM"
       },
       {
         "ticker": "FOX",
@@ -955,7 +955,7 @@
         "intra_pct": 4.87,
         "rs1m": 1.153,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:FOX"
+        "tradingview_symbol": "FOX"
       },
       {
         "ticker": "DDOG",
@@ -968,7 +968,7 @@
         "intra_pct": 0.5,
         "rs1m": 1.101,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:DDOG"
+        "tradingview_symbol": "DDOG"
       },
       {
         "ticker": "MRNA",
@@ -981,7 +981,7 @@
         "intra_pct": 1.96,
         "rs1m": 1.029,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:MRNA"
+        "tradingview_symbol": "MRNA"
       },
       {
         "ticker": "STX",
@@ -991,10 +991,10 @@
         "price_date": "2026-12-21",
         "price_source": "yfinance batch download",
         "price_status": "current",
-        "intra_pct": -0.36,
+        "intra_pct": -0.37,
         "rs1m": 0.971,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:STX"
+        "tradingview_symbol": "STX"
       },
       {
         "ticker": "MOS",
@@ -1007,7 +1007,7 @@
         "intra_pct": 2.69,
         "rs1m": 0.961,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:MOS"
+        "tradingview_symbol": "MOS"
       },
       {
         "ticker": "HII",
@@ -1020,7 +1020,7 @@
         "intra_pct": 3.07,
         "rs1m": 0.959,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:HII"
+        "tradingview_symbol": "HII"
       },
       {
         "ticker": "NCLH",
@@ -1033,7 +1033,7 @@
         "intra_pct": -1.38,
         "rs1m": 0.933,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:NCLH"
+        "tradingview_symbol": "NCLH"
       },
       {
         "ticker": "KMX",
@@ -1046,7 +1046,7 @@
         "intra_pct": -2.16,
         "rs1m": 0.893,
         "trend_grade": "A",
-        "tradingview_symbol": "NYSE:KMX"
+        "tradingview_symbol": "KMX"
       },
       {
         "ticker": "MU",
@@ -1059,7 +1059,7 @@
         "intra_pct": -0.69,
         "rs1m": 0.889,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:MU"
+        "tradingview_symbol": "MU"
       },
       {
         "ticker": "SNPS",
@@ -1072,7 +1072,7 @@
         "intra_pct": -1.76,
         "rs1m": 0.799,
         "trend_grade": "B",
-        "tradingview_symbol": "NASDAQ:SNPS"
+        "tradingview_symbol": "SNPS"
       }
     ],
     "lagging": [
@@ -1087,7 +1087,7 @@
         "intra_pct": 0.33,
         "rs1m": -4.961,
         "trend_grade": "A",
-        "tradingview_symbol": "NASDAQ:PTC"
+        "tradingview_symbol": "PTC"
       },
       {
         "ticker": "FE",
@@ -1100,7 +1100,7 @@
         "intra_pct": 0.47,
         "rs1m": -2.899,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:FE"
+        "tradingview_symbol": "FE"
       },
       {
         "ticker": "EXC",
@@ -1113,7 +1113,7 @@
         "intra_pct": -0.1,
         "rs1m": -2.89,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:EXC"
+        "tradingview_symbol": "EXC"
       },
       {
         "ticker": "L",
@@ -1126,7 +1126,7 @@
         "intra_pct": 0.75,
         "rs1m": -2.735,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:L"
+        "tradingview_symbol": "L"
       },
       {
         "ticker": "DUK",
@@ -1139,7 +1139,7 @@
         "intra_pct": 0.13,
         "rs1m": -2.72,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:DUK"
+        "tradingview_symbol": "DUK"
       },
       {
         "ticker": "MTB",
@@ -1152,7 +1152,7 @@
         "intra_pct": -0.4,
         "rs1m": -2.666,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:MTB"
+        "tradingview_symbol": "MTB"
       },
       {
         "ticker": "HIG",
@@ -1165,7 +1165,7 @@
         "intra_pct": 1.02,
         "rs1m": -2.639,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:HIG"
+        "tradingview_symbol": "HIG"
       },
       {
         "ticker": "MDLZ",
@@ -1178,7 +1178,7 @@
         "intra_pct": -0.64,
         "rs1m": -2.632,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:MDLZ"
+        "tradingview_symbol": "MDLZ"
       },
       {
         "ticker": "COST",
@@ -1191,7 +1191,7 @@
         "intra_pct": -1.02,
         "rs1m": -2.56,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:COST"
+        "tradingview_symbol": "COST"
       },
       {
         "ticker": "CL",
@@ -1204,7 +1204,7 @@
         "intra_pct": -0.72,
         "rs1m": -2.531,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:CL"
+        "tradingview_symbol": "CL"
       },
       {
         "ticker": "KO",
@@ -1217,7 +1217,7 @@
         "intra_pct": -0.65,
         "rs1m": -2.515,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:KO"
+        "tradingview_symbol": "KO"
       },
       {
         "ticker": "LEN",
@@ -1230,7 +1230,7 @@
         "intra_pct": -1.78,
         "rs1m": -2.46,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:LEN"
+        "tradingview_symbol": "LEN"
       },
       {
         "ticker": "EG",
@@ -1243,7 +1243,7 @@
         "intra_pct": 0.43,
         "rs1m": -2.41,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:EG"
+        "tradingview_symbol": "EG"
       },
       {
         "ticker": "CAG",
@@ -1256,7 +1256,7 @@
         "intra_pct": -1.2,
         "rs1m": -2.344,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:CAG"
+        "tradingview_symbol": "CAG"
       },
       {
         "ticker": "ADM",
@@ -1269,7 +1269,7 @@
         "intra_pct": -0.54,
         "rs1m": -2.262,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:ADM"
+        "tradingview_symbol": "ADM"
       },
       {
         "ticker": "RF",
@@ -1282,7 +1282,7 @@
         "intra_pct": -0.21,
         "rs1m": -2.237,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:RF"
+        "tradingview_symbol": "RF"
       },
       {
         "ticker": "PPL",
@@ -1295,7 +1295,7 @@
         "intra_pct": -0.03,
         "rs1m": -2.214,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:PPL"
+        "tradingview_symbol": "PPL"
       },
       {
         "ticker": "AFL",
@@ -1308,7 +1308,7 @@
         "intra_pct": 0.24,
         "rs1m": -2.21,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:AFL"
+        "tradingview_symbol": "AFL"
       },
       {
         "ticker": "ES",
@@ -1321,7 +1321,7 @@
         "intra_pct": -1.39,
         "rs1m": -2.204,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:ES"
+        "tradingview_symbol": "ES"
       },
       {
         "ticker": "LNT",
@@ -1334,7 +1334,7 @@
         "intra_pct": 0.37,
         "rs1m": -2.178,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:LNT"
+        "tradingview_symbol": "LNT"
       },
       {
         "ticker": "WM",
@@ -1347,7 +1347,7 @@
         "intra_pct": -0.4,
         "rs1m": -2.17,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:WM"
+        "tradingview_symbol": "WM"
       },
       {
         "ticker": "HRL",
@@ -1360,7 +1360,7 @@
         "intra_pct": 0.6,
         "rs1m": -2.153,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:HRL"
+        "tradingview_symbol": "HRL"
       },
       {
         "ticker": "JNJ",
@@ -1373,7 +1373,7 @@
         "intra_pct": 0.1,
         "rs1m": -2.127,
         "trend_grade": "C",
-        "tradingview_symbol": "NYSE:JNJ"
+        "tradingview_symbol": "JNJ"
       },
       {
         "ticker": "EVRG",
@@ -1386,7 +1386,7 @@
         "intra_pct": 1.13,
         "rs1m": -2.127,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:EVRG"
+        "tradingview_symbol": "EVRG"
       },
       {
         "ticker": "WMT",
@@ -1399,7 +1399,7 @@
         "intra_pct": -0.15,
         "rs1m": -2.12,
         "trend_grade": "C",
-        "tradingview_symbol": "NASDAQ:WMT"
+        "tradingview_symbol": "WMT"
       }
     ]
   },
