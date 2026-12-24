@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T19:33:36+00:00",
+  "generated_at_utc": "2026-12-24T23:48:18+00:00",
   "benchmark": "SPY",
   "columns": [
     {
@@ -112,7 +112,7 @@
             "short": "SPXS"
           },
           "mini_rs_chart": "data/mini_rs/SPY.png",
-          "volume_ratio": 0.53
+          "volume_ratio": 0.54
         },
         {
           "ticker": "TLT",
@@ -139,7 +139,7 @@
             "short": "TMV"
           },
           "mini_rs_chart": "data/mini_rs/TLT.png",
-          "volume_ratio": 0.44
+          "volume_ratio": 0.45
         },
         {
           "ticker": "IEF",
@@ -149,7 +149,7 @@
           "short_name": "7-10 Year Treasury Bond",
           "last": 90.73,
           "price_date": "2026-12-24",
-          "price_source": "yfinance Ticker.history fallback",
+          "price_source": "yfinance batch download",
           "price_status": "current",
           "intra_pct": -0.04,
           "d1_pct": -0.02,
@@ -287,12 +287,12 @@
           "price_source": "yfinance batch download",
           "price_status": "current",
           "intra_pct": 0.08,
-          "d1_pct": 0.04,
-          "d5_pct": 1.19,
-          "d20_pct": 3.75,
+          "d1_pct": 0.0,
+          "d5_pct": 1.15,
+          "d20_pct": 3.71,
           "atr_pct": 1.05,
-          "dist50_atr": 0.8,
-          "rs1m": 0.109,
+          "dist50_atr": 0.76,
+          "rs1m": 0.1,
           "trend_grade": "B",
           "above_20d": true,
           "above_50d": true,
@@ -333,7 +333,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLK.png",
-          "volume_ratio": 0.29
+          "volume_ratio": 0.31
         },
         {
           "ticker": "XLF",
@@ -360,7 +360,7 @@
             "short": "FAZ"
           },
           "mini_rs_chart": "data/mini_rs/XLF.png",
-          "volume_ratio": 0.31
+          "volume_ratio": 0.32
         },
         {
           "ticker": "XLE",
@@ -441,7 +441,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLI.png",
-          "volume_ratio": 0.33
+          "volume_ratio": 0.35
         },
         {
           "ticker": "XLY",
@@ -495,7 +495,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLP.png",
-          "volume_ratio": 0.28
+          "volume_ratio": 0.29
         },
         {
           "ticker": "XLU",
@@ -549,7 +549,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLB.png",
-          "volume_ratio": 0.34
+          "volume_ratio": 0.35
         },
         {
           "ticker": "XLRE",
@@ -566,7 +566,7 @@
           "d5_pct": 2.17,
           "d20_pct": 2.99,
           "atr_pct": 1.33,
-          "dist50_atr": 2.63,
+          "dist50_atr": 2.64,
           "rs1m": -0.088,
           "trend_grade": "A",
           "above_20d": true,
@@ -576,7 +576,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLRE.png",
-          "volume_ratio": 0.43
+          "volume_ratio": 0.44
         },
         {
           "ticker": "XLC",
@@ -603,7 +603,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLC.png",
-          "volume_ratio": 0.5
+          "volume_ratio": 0.51
         }
       ]
     },
@@ -635,7 +635,7 @@
             "short": "SQQQ"
           },
           "mini_rs_chart": "data/mini_rs/QQQ.png",
-          "volume_ratio": 0.41
+          "volume_ratio": 0.42
         },
         {
           "ticker": "IWM",
@@ -662,7 +662,7 @@
             "short": "TZA"
           },
           "mini_rs_chart": "data/mini_rs/IWM.png",
-          "volume_ratio": 0.36
+          "volume_ratio": 0.37
         },
         {
           "ticker": "IWF",
@@ -770,7 +770,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/USMV.png",
-          "volume_ratio": 0.53
+          "volume_ratio": 0.54
         }
       ]
     },
@@ -802,7 +802,7 @@
             "short": "SOXS"
           },
           "mini_rs_chart": "data/mini_rs/SMH.png",
-          "volume_ratio": 0.47
+          "volume_ratio": 0.48
         },
         {
           "ticker": "SOXX",
@@ -969,7 +969,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/XLP.png",
-          "volume_ratio": 0.28
+          "volume_ratio": 0.29
         },
         {
           "ticker": "XLU",
@@ -1050,7 +1050,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/USMV.png",
-          "volume_ratio": 0.53
+          "volume_ratio": 0.54
         },
         {
           "ticker": "SPLV",
@@ -1077,7 +1077,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/SPLV.png",
-          "volume_ratio": 0.35
+          "volume_ratio": 0.41
         },
         {
           "ticker": "BIL",
@@ -1104,7 +1104,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/BIL.png",
-          "volume_ratio": 0.58
+          "volume_ratio": 0.62
         }
       ]
     },
@@ -1136,7 +1136,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/GLD.png",
-          "volume_ratio": 0.34
+          "volume_ratio": 0.35
         },
         {
           "ticker": "SLV",
@@ -1163,7 +1163,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/SLV.png",
-          "volume_ratio": 0.38
+          "volume_ratio": 0.39
         },
         {
           "ticker": "USO",
@@ -1190,7 +1190,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/USO.png",
-          "volume_ratio": 0.59
+          "volume_ratio": 0.6
         },
         {
           "ticker": "DBC",
@@ -1244,7 +1244,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/VNQ.png",
-          "volume_ratio": 0.32
+          "volume_ratio": 0.34
         },
         {
           "ticker": "REET",
@@ -1373,7 +1373,7 @@
           "d1_pct": 0.03,
           "d5_pct": 1.7,
           "d20_pct": 3.0,
-          "atr_pct": 1.42,
+          "atr_pct": 1.41,
           "dist50_atr": -0.54,
           "rs1m": -0.045,
           "trend_grade": "C",
@@ -1454,7 +1454,7 @@
           "d1_pct": 0.79,
           "d5_pct": 4.4,
           "d20_pct": 1.5,
-          "atr_pct": 1.3,
+          "atr_pct": 1.29,
           "dist50_atr": -1.37,
           "rs1m": -0.346,
           "trend_grade": "C",
@@ -1465,7 +1465,7 @@
             "short": null
           },
           "mini_rs_chart": "data/mini_rs/FXI.png",
-          "volume_ratio": 0.61
+          "volume_ratio": 0.62
         },
         {
           "ticker": "VGK",
