@@ -1,6 +1,6 @@
 {
   "app": "CLOUD & CAPITAL - Market Tape",
-  "generated_at_utc": "2026-12-25T19:21:26+00:00",
+  "generated_at_utc": "2026-12-25T23:35:19+00:00",
   "benchmark": "SPY",
   "group_count": 7,
   "instrument_count": 48,
@@ -70,7 +70,7 @@
     "tickers_total": 339,
     "tickers_used": 331,
     "filtered_out_count": 8,
-    "generated_at_utc": "2026-12-25T19:21:26+00:00",
+    "generated_at_utc": "2026-12-25T23:35:19+00:00",
     "data_quality": [
       {
         "ticker": "MKTX",
@@ -293,7 +293,7 @@
         "name": "International Business Machines Corporation",
         "price": 284.53,
         "price_date": "2026-12-24",
-        "price_source": "yfinance batch download",
+        "price_source": "yfinance Ticker.history fallback",
         "price_status": "current",
         "intra_pct": 1.57,
         "rs1m": 1.122,
@@ -950,7 +950,7 @@
         "name": "International Business Machines Corporation",
         "price": 284.53,
         "price_date": "2026-12-24",
-        "price_source": "yfinance batch download",
+        "price_source": "yfinance Ticker.history fallback",
         "price_status": "current",
         "intra_pct": 1.57,
         "rs1m": 1.122,
