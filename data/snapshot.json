@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T20:54:02+00:00",
+  "generated_at_utc": "2027-01-02T02:00:21+00:00",
   "benchmark": "SPY",
   "columns": [
     {
@@ -755,7 +755,7 @@
           "price_date": "2026-12-31",
           "price_source": "yfinance batch download",
           "price_status": "current",
-          "intra_pct": -0.62,
+          "intra_pct": -0.61,
           "d1_pct": -0.63,
           "d5_pct": -0.22,
           "d20_pct": -0.81,
@@ -1035,7 +1035,7 @@
           "price_date": "2026-12-31",
           "price_source": "yfinance batch download",
           "price_status": "current",
-          "intra_pct": -0.62,
+          "intra_pct": -0.61,
           "d1_pct": -0.63,
           "d5_pct": -0.22,
           "d20_pct": -0.81,
@@ -1450,7 +1450,7 @@
           "price_date": "2026-12-31",
           "price_source": "yfinance batch download",
           "price_status": "current",
-          "intra_pct": 1.03,
+          "intra_pct": 1.02,
           "d1_pct": 1.05,
           "d5_pct": 0.82,
           "d20_pct": 0.06,
